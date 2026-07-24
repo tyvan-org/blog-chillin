@@ -21,9 +21,6 @@ ShowPostNavLinks: true
 ShowCodeCopyButtons: true
 ---
 
-Date: 2026-06-14  
-Status: deployed  
-Scope: personal dev notes, sanitized
 
 ## Why I Wanted Netdata
 
