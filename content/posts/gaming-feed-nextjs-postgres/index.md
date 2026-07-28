@@ -84,24 +84,6 @@ This split keeps the web request path boring in the best possible way. Opening t
 
 The page just reads saved articles from PostgreSQL and renders them. The background pipeline does the crawling work separately.
 
-## Tech Stack
-
-The final stack is:
-
-- Next.js 15 with the App Router
-- React 19
-- TypeScript
-- Tailwind CSS
-- PostgreSQL with `pg`
-- Redis Streams for crawl jobs
-- Zod for query parsing
-- date-fns for formatting dates
-- lucide-react for icons
-
-The original design considered Prisma, but I ended up using direct PostgreSQL queries through `pg`.
-
-For this project, that made more sense. The database already existed, the article table already had data, and I did not need a migration layer just to ask Postgres, "hey, got any news about games where people yell at frame rates?"
-
 ## Scheduler
 
 The feed stays fresh through a Kubernetes `CronJob`.
@@ -244,30 +226,6 @@ The article cards are the important part. They need to be easy to scan on deskto
 Images use the article image when available. If an article does not have one, the app falls back to recognizable source images for known sources like IGN, PC Gamer, and Steam.
 
 RSS summaries can sometimes arrive with HTML fragments, entities, and other tiny bits of content confetti. The app cleans those summaries before rendering them so the feed does not look like someone sneezed into an XML parser.
-
-## API Routes
-
-I also added two API routes:
-
-```text
-GET /api/articles
-GET /api/sources
-```
-
-`/api/articles` accepts the same query parameters as the main page:
-
-```text
-page
-limit
-source
-q
-```
-
-It returns article data plus pagination metadata.
-
-`/api/sources` returns the available sources with display labels and article counts.
-
-The page itself is server-rendered, but having API routes gives me a clean path for future client-side features or external integrations.
 
 ## Database Configuration
 
