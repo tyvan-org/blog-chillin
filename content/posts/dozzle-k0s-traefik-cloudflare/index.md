@@ -20,6 +20,8 @@ ShowPostNavLinks: true
 ShowCodeCopyButtons: true
 ---
 
+![Dozzle dashboard](dozzle.png)
+
 ## Why I Wanted Dozzle
 
 I maintain a small k0s Kubernetes cluster for my personal services. `kubectl logs` works fine, but after a while it becomes tiring to keep jumping between namespaces, deployments, replicas, and pod names.
