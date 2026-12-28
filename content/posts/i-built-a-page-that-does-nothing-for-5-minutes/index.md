@@ -18,6 +18,8 @@ ShowPostNavLinks: true
 ShowCodeCopyButtons: true
 ---
 
+![The five-minute browser detox page at sunset](pic1.png)
+
 My problem is the switch. I'll be scrolling, then I sit down to do something that needs real focus, and my head is still on the feed. With everything on my phone built to keep me there, I figured I needed some kind of detox I could take right before work.
 
 So I made one: [detox.tyvan.dev](https://detox.tyvan.dev/)
