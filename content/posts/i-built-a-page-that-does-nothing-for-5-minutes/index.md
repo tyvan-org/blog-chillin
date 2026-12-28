@@ -38,7 +38,7 @@ The browser already tells you when a page loses focus, so most of this was easy.
 
 ## The first version was ugly
 
-I built this with Claude, and the first mockup was a few thin circles on a dark background. That was supposed to be water. My feedback was, word for word, "so ugly, no taste at all" (it sounds worse in Vietnamese).
+The first mockup was a few thin circles on a dark background. That was supposed to be water. My feedback was, word for word, "so ugly, no taste at all" (it sounds worse in Vietnamese).
 
 The next round had a lake at night, foggy mountains and a rainy window. I couldn't see why I had to pick one, so now you get a random one each time. Later I added snow, embers and a beach at sunset.
 
